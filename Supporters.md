@@ -1,1 +1,1 @@
-Thanks to [Dashboard Kit](https://dashboardkit.io/) for giving away copy of their premium theme to be used for the project.
+- Thanks to [Dashboard Kit](https://dashboardkit.io/) for giving away copy of their premium theme to be used for the project.
