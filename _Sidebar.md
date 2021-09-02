@@ -2,8 +2,8 @@
 * [Planned Features](./Planned-Features-List)
 * [Screenshots](./Screenshots)
   * Authentication
-    * [Registration]()
-    * [Login](./Authentication)
+    * [Sign Up](./Sign-Up)
+    * [Sign In](./Sign-In)
 
   * Tasks
     * [Home](./Tasks-Home)

@@ -6,6 +6,7 @@ The idea is to keep the community informed as the development makes progress, at
 > Data shown the screenshots is dummy data, copied over the from the default theme used in the project.
 
 * Authentication
-  * [Login](./Authentication)
+  * [Sign In](./Sign-In)
+  * [Sign Up](./Sign-Up)
 * Tasks
   * [Home](./Tasks-Home)
