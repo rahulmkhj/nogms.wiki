@@ -1,5 +1,5 @@
 * [Home](./Home.md)
-* [Planned Features](./Planned-Features-List.md)
+* [Planned Features](./Planned-Features-List)
 * Screenshots
   * Authentication
     * [Registration]()
