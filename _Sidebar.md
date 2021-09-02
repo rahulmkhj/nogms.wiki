@@ -1,7 +1,7 @@
-* [Home](./Home.md)
+* [Home](./Home)
 * [Planned Features](./Planned-Features-List)
 * Screenshots
   * Authentication
     * [Registration]()
-    * [Login](https://github.com/rahulmkhj/nogms/wiki/Authentication)
+    * [Login](./Authentication)
 
