@@ -3,5 +3,5 @@
 * Screenshots
   * Authentication
     * [Registration]()
-    * [Login](./Authentication.md)
+    * [Login](https://github.com/rahulmkhj/nogms/wiki/Authentication.md)
 
