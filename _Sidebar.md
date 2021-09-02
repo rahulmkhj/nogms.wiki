@@ -5,3 +5,5 @@
     * [Registration]()
     * [Login](./Authentication)
 
+  * Tasks
+    * [Home](./Tasks-Home)
