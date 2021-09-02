@@ -1,2 +1,2 @@
-Registration Screen:
-![Registration Page](./images/screenshots/auth/register.png)
+Sign Up Screen:
+![Sign-Up Page](./images/screenshots/auth/sign-up.png)
