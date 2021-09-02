@@ -8,5 +8,6 @@ The idea is to keep the community informed as the development makes progress, at
 * Authentication
   * [Sign In](./Sign-In)
   * [Sign Up](./Sign-Up)
+  * [Change Password](./Change-Password)
 * Tasks
   * [Home](./Tasks-Home)
