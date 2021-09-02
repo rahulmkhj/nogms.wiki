@@ -1,2 +1,2 @@
 Login Screen:
-![Loign Page](/images/screenshots/auth/login.png)
+![Loign Page](./images/screenshots/auth/login.png)
