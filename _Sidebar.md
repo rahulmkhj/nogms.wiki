@@ -3,5 +3,5 @@
 * Screenshots
   * Authentication
     * [Registration]()
-    * [Login](./Authentication)
+    * [Login](./Screenshots/Authentication)
 
